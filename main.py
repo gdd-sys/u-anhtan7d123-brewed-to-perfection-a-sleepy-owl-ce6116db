@@ -2,10 +2,13 @@
 """Brewed to Perfection: A Sleepy Owl Barista's First Latte Art — make.fun entry.
 
 The entry image is entry.png beside this file: a tiny sleepy owl barista
-in a cream cafe apron, one eye half-shut and feathers slightly ruffled,
-carefully pouring steamed milk from a steel pitcher into a big ceramic
-mug to reveal a hilariously crooked, lopsided latte-art heart, in a cozy
-golden morning cafe. Cozy storybook illustration, charm first.
+in a cream cafe apron, on tiptoe with one foot lifted and a wing raised
+for balance, one eye shut in a sleepy crescent and the other droopy-open,
+bed-head feathers ruffled, carefully pouring steamed milk from a steel
+pitcher into an oversized ceramic mug to reveal a hilariously crooked
+latte-art heart — one lobe bulging, the other stretched flat, tip hooked
+sideways — in a cozy golden morning cafe. Storybook illustration, charm
+first.
 
 This program copies entry.png to /output/entry.png and verifies the
 copy byte-for-byte with sha256. Standard library only, no network.
